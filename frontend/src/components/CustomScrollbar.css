@@ -30,7 +30,7 @@
   background: #c6ff00;
   border-radius: 999px;
   cursor: grab;
-  box-shadow: 0 0 14px rgba(198, 255, 0, 0.65), 0 4px 10px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
   transition: background 0.15s ease, box-shadow 0.15s ease;
   display: flex;
   align-items: center;
@@ -41,7 +41,7 @@
 .custom-scrollbar-thumb:hover,
 .custom-scrollbar-thumb.dragging {
   background: #d4ff33;
-  box-shadow: 0 0 20px rgba(198, 255, 0, 0.95), 0 4px 14px rgba(0, 0, 0, 0.95);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.95);
 }
 
 .custom-scrollbar-thumb.dragging {

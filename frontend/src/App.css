@@ -468,7 +468,7 @@ html, body {
 
 .shatter-letter-green {
   color: #c6ff00 !important;
-  text-shadow: 0 0 40px rgba(198, 255, 0, 0.45), 0 10px 40px rgba(0, 0, 0, 0.95);
+  text-shadow: 0 10px 40px rgba(0, 0, 0, 0.95);
 }
 
 /* ==========================================================================
